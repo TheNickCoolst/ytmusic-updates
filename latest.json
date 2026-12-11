@@ -1,0 +1,10 @@
+{
+  "apkVersion": "1.8.48",
+  "apk": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/ytmusic-mobile-1.8.48.apk",
+  "ipa": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/ytmusic-mobile-45.ipa",
+  "version": 48,
+  "checksum": "b8c65fb1eb6ab94704545423d485116fa963b31485b28ed938863ddf64c6bc10",
+  "minNative": "1.7.0",
+  "notes": "Merge pull request #5 from TheNickCoolst/ci/build-on-pull-requests",
+  "url": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/web-48.zip"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "YT Music Mobile",
+  "identifier": "io.github.thenickcoolst.ytmusicmobile",
+  "subtitle": "Eigene App-Quelle",
+  "iconURL": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/icon.png",
+  "apps": [
+    {
+      "name": "YT Music",
+      "bundleIdentifier": "com.thenickcoolst.ytmusicmobile",
+      "developerName": "TheNickCoolst",
+      "subtitle": "YouTube Music mit DJ-Modus",
+      "localizedDescription": "YouTube Music mit Empfehlungen, DJ-Modus, Songtexten und Hintergrund-Wiedergabe. Aktualisiert sich selbst.",
+      "iconURL": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/icon.png",
+      "tintColor": "#FF0033",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "buildVersion": "45",
+          "date": "2026-12-06T13:27:40Z",
+          "localizedDescription": "feat: DJ console with knobs, pads and a level meter (Android)",
+          "downloadURL": "https://raw.githubusercontent.com/TheNickCoolst/ytmusic-updates/main/ytmusic-mobile-45.ipa",
+          "size": 1602174,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
